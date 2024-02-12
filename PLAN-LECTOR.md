@@ -1,0 +1,1 @@
+Luca es un joven monstruo marino fascinado con el mundo de la superficie. En compañía de Alberto, su nuevo mejor amigo, se atreverá a salir a tierra firme y pasará un verano inolvidable en el pintoresco pueblo italiano 

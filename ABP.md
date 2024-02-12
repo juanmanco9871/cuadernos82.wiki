@@ -1,3 +1,11 @@
-cuaderno de juan manco 
+# FASE 1:
 
-regresar al sitio de JUANPEREZU.COM
+MI EQUIPO DE TRABAJO
+
+JUAN MANCO
+
+GABRIEL ATENCIA
+
+JERONIMO TORRES
+
+

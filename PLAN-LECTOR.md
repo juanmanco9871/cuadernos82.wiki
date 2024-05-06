@@ -6,3 +6,6 @@ plan lector: ¡aaah!.. el grito no provenía de un par de pescadores asustados, 
 
 lunes 19 de febrero de 2024...
 plan lector: se suponía de los salmonetes de su familia, también conocidos como chivos, debían estar en el interior. pero en cambio, estaban nadando por todas partes y comiendo a su paso 
+
+Lunes 06 de mayo del 2024..
+Plan lector: 
